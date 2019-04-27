@@ -79,11 +79,9 @@ Open CMake and complete the fields:
 
 Use `Visual Studio 16 2019` as the generator and configure until there is no red option. Then press generate. It will create some files and folders in `%PROJECT_PATH%\build`.
 
-Open `3DCurator.sln`. It will launch Visual Studio. Open *Project Properties* go to *Configuration Properties > Linker > System* and:
+Open `3DCurator.sln`. It will launch Visual Studio. Set 3DCurator solution as default project and build, open *Project Properties* go to *Configuration Properties > Linker > System* and:
 
 - In *SubSystem* select the option *Windows (/SUBSYSTEM:WINDOWS)*
 - In *Enable Large Adresses* select the option *Yes (/LARGEADRESSAWARE)*
 
-Set 3DCurator solution as default project and build.
-
-Once compiled, copy to the `build\Release` folder the DLL files `libEGL.dll`, `libGLESv2.dll`, `Qt5Core.dll`, `Qt5Gui.dll` and `Qt5Widgets.dll` from `C:\Qt\Qt5.12.3\5.12.3\msvc2019_64\bin`.
+Build the solution and, once compiled, copy to the `build\Release` folder the DLL files `libEGL.dll`, `libGLESv2.dll`, `Qt5Core.dll`, `Qt5Gui.dll` and `Qt5Widgets.dll` from `C:\Qt\Qt5.12.3\5.12.3\msvc2019_64\bin`.
