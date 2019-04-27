@@ -23,16 +23,11 @@ Download [Boost 1.70.0](http://sourceforge.net/projects/boost/files/boost/1.70.0
 > b2 toolset=msvc --build-type=complete --abbreviate-paths address-model=64 install -j4
 ```
 
-When finished, create a new environment variable `BOOST_ROOT` with the value `C:\Boost`
+When finished, create a new environment variable `BOOST_DIR` with the value `C:\Boost\lib`
 
 #### Install OpenCV
 
-Download [OpenCV 4.1.0](https://sourceforge.net/projects/opencvlibrary/files/4.1.0/opencv-4.1.0-vc14_vc15.exe/download) and extract to `C:\OpenCV\4.1.0\`. Create two new environment variables:
-
-- `OPENCV_ROOT` with the value `C:\OpenCV\4.1.0\opencv\build\x64\vc15`
-- `OPENCV_DIR` with the value `C:\OpenCV\4.1.0\opencv\build\x64\vc15\lib`
-
-and add `C:\OpenCV\4.1.0\opencv\build\x64\vc15\bin` to the path. 
+Download [OpenCV 4.1.0](https://sourceforge.net/projects/opencvlibrary/files/4.1.0/opencv-4.1.0-vc14_vc15.exe/download) and extract to `C:\OpenCV\4.1.0\`. Create a new environment variables `OPENCV_DIR` with the value `C:\OpenCV\4.1.0\opencv\build\x64\vc15\lib` and add `C:\OpenCV\4.1.0\opencv\build\x64\vc15\bin` to the path. 
 
 #### Install VTK
 
