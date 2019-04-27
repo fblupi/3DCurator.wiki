@@ -10,7 +10,7 @@ Once Xcode has been successfully installed, you have to install Xcode Command Li
 $ xcode-select --install
 ```
 
-Some packages need headers from Xcode but, since MacOS Mojave (10.14), they are not placed in `usr/include` by default. To fix it, you have to run a legacy installer that the own Xcode provides on `/Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg`
+Some packages need headers from Xcode but, since MacOS Mojave (10.14), they are not placed in `usr/include` by default. To fix it, you have to run a legacy installer that the own Xcode provides on `/Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg`.
 
 #### 1.2. Install Homebrew
 
@@ -28,7 +28,14 @@ $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/inst
 $ brew install cmake boost opencv qt vtk itk
 ```
 
+Add Qt to the path (if you don't use zsh, you must change .zshrc by .bashrc):
+
+```
+$ echo 'export PATH="/usr/local/opt/qt/bin:$PATH"' >> ~/.zshrc
+```
+
 Last libraries version tested are:
+
 - CMake 3.14.3
 - Boost 1.69.0
 - OpenCV 4.1.0
@@ -52,7 +59,7 @@ $ git clone git@github.com:your-github-user/3DCurator.git
 
 ### 3. Compile and run
 
-Create a build folder and generate `makefile`
+Create a build folder and generate `makefile`:
 
 ```
 $ mkdir build
@@ -60,7 +67,7 @@ $ cd build
 $ cmake ../src
 ```
 
-Generate executable
+Generate executable:
 
 ```
 $ make
@@ -69,5 +76,5 @@ $ make
 Run it from Finder by opening the generated 3DCurator.app file or running in a terminal:
 
 ```
-$ ./3DCurator.app/Contents/MacOS/3DCurator
+$ 3DCurator.app/Contents/MacOS/3DCurator
 ```
