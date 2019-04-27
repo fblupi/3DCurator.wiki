@@ -79,4 +79,4 @@ Open `3DCurator.sln`. It will launch Visual Studio. Set 3DCurator solution as de
 - In *SubSystem* select the option *Windows (/SUBSYSTEM:WINDOWS)*
 - In *Enable Large Adresses* select the option *Yes (/LARGEADRESSAWARE)*
 
-Build the solution and, once compiled, copy to the `build\Release` folder the DLL files `libEGL.dll`, `libGLESv2.dll`, `Qt5Core.dll`, `Qt5Gui.dll` and `Qt5Widgets.dll` from `C:\Qt\Qt5.12.3\5.12.3\msvc2019_64\bin`.
+Compile by clicking on Build Solution and execute opening the program generated on `%PROJECT_PATH%\build\Release\3DCurator.exe`
