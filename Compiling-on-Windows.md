@@ -80,3 +80,7 @@ Open `3DCurator.sln`. It will launch Visual Studio. Set 3DCurator solution as de
 - In *Enable Large Adresses* select the option *Yes (/LARGEADRESSAWARE)*
 
 Compile by clicking on Build Solution and execute opening the program generated on `%PROJECT_PATH%\build\Release\3DCurator.exe`
+
+---
+
+If you have some error during this process, please read the [FAQ](https://github.com/fblupi/3DCurator/wiki/FAQ-Development) before contacting us.
