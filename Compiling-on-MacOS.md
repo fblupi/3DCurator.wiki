@@ -78,3 +78,7 @@ Run it from Finder by opening the generated 3DCurator.app file or running in a t
 ```
 $ 3DCurator.app/Contents/MacOS/3DCurator
 ```
+
+---
+
+If you have some error during this process, please read the [FAQ](https://github.com/fblupi/3DCurator/wiki/FAQ-Development) before contacting us.
