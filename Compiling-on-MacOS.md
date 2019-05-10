@@ -64,7 +64,7 @@ Create a build folder and generate `makefile`:
 ```
 $ mkdir build
 $ cd build
-$ cmake ../src
+$ cmake ..
 ```
 
 Generate executable:
