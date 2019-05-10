@@ -69,7 +69,7 @@ You can also fork the repository and use ssh to clone it:
 
 Open CMake and complete the fields:
 
-- src: `%PROJECT_PATH%\src`
+- src: `%PROJECT_PATH%`
 - build: `%PROJECT_PATH%\build`
 
 Use `Visual Studio 16 2019` as the generator and configure until there is no red option. Then press generate. It will create some files and folders in `%PROJECT_PATH%\build`.
