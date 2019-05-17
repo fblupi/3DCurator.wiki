@@ -1,6 +1,6 @@
 We use the i18n management of Qt. It is quite simple. In the source code, we use a string for example 'LINE_SELCTION' and we define an XML file with .ts extension for each locale.
 
-For each translation we have to type:
+For each translation we have to type in the corresponding place of the XML (separated by UI class) the code below:
 
 ```
 <message>
