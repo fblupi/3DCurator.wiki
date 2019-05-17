@@ -5,6 +5,7 @@ It makes use of high-level libraries: Qt, VTK, ITK, OpenCV and Boost under the C
 Read more info:
 
 - [Getting Started](https://github.com/fblupi/3DCurator/wiki/Getting-Started)
+- [Internationalization](https://github.com/fblupi/3DCurator/wiki/Internationalization)
 - [FAQ Development](https://github.com/fblupi/3DCurator/wiki/FAQ-Development)
 
 Next: [Getting Started](https://github.com/fblupi/3DCurator/wiki/Getting-Started)
