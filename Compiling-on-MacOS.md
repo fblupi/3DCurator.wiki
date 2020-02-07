@@ -36,12 +36,12 @@ $ echo 'export PATH="/usr/local/opt/qt/bin:$PATH"' >> ~/.zshrc
 
 Last libraries version tested are:
 
-- CMake 3.14.3
-- Boost 1.69.0
-- OpenCV 4.1.0
-- Qt 5.12.2
+- CMake 3.16.3
+- Boost 1.72.0
+- OpenCV 4.2.0
+- Qt 5.14.1
 - VTK 8.2.0
-- ITK 4.13.2
+- ITK 5.0.1
 
 ### Download the source code
 
