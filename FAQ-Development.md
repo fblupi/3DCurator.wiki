@@ -8,3 +8,5 @@ using ::isinf;
 ```
 
 I have dealt with this same error by building from source the libraries with brew. It makes the libraries installation process much slower than building with bottles, but it will fix this linkage error.
+
+Another useful solution is the one described [here](https://superuser.com/questions/1555092/cmath-compilation-errors-with-clang-10-on-mac-os-catalina).
