@@ -70,6 +70,22 @@ Run it from Finder by opening the generated 3DCurator.app file or running in a t
 $ 3DCurator.app/Contents/MacOS/3DCurator
 ```
 
+### Generate executable
+
+Install `dylibbundler`
+
+
+```bash
+brew install dylibbundler
+```
+
+Bundle the app (it takes some time) and generate the zip to distribute it:
+
+```bash
+sh bundle-mac.sh
+cd build && zip -r 3DCurator.zip 3DCurator.app
+```
+
 ---
 
 If you have some error during this process, please read the [FAQ](https://github.com/fblupi/3DCurator/wiki/FAQ-Development) before contacting us.
