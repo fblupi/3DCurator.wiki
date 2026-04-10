@@ -9,9 +9,6 @@ Once Xcode has been successfully installed, you have to install Xcode Command Li
 ```
 $ xcode-select --install
 ```
-
-Some packages need headers from Xcode but, since MacOS Mojave (10.14), they are not placed in `usr/include` by default. To fix it, you have to run a legacy installer that the own Xcode provides on `/Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg`.
-
 #### Install Homebrew
 
 Install Homebrew by running on a terminal:
@@ -28,20 +25,14 @@ $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/inst
 $ brew install cmake boost opencv qt vtk itk
 ```
 
-Add Qt to the path (if you don't use zsh, you must change .zshrc by .bashrc):
-
-```
-$ echo 'export PATH="/usr/local/opt/qt/bin:$PATH"' >> ~/.zshrc
-```
-
 Last libraries version tested are:
 
-- CMake 3.16.3
-- Boost 1.72.0
-- OpenCV 4.2.0
-- Qt 5.14.1
-- VTK 8.2.0
-- ITK 5.0.1
+- CMake 4.3.1
+- Boost 1.90.0
+- OpenCV 4.13.0
+- Qt 6.11.0
+- VTK 9.5.2
+- ITK 5.4.5
 
 ### Download the source code
 
